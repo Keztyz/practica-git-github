@@ -12,3 +12,7 @@ GitHub es una plataforma en la nube que aloja repositorios remotos, permitiendo 
 
 \* git pull: Descarga los cambios desde el repositorio remoto y los fusiona inmediatamente con el local.
 
+
+
+\## Comandos avanzados
+
